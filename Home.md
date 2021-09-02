@@ -10,8 +10,9 @@
 문진영 : https://github.com/moonjinyoung
 
 # 프로젝트 구조
+<img src="https://user-images.githubusercontent.com/78909727/131829052-1aed1394-39c6-4d57-aea1-6293146adaf8.png" width=100% />
 
-https://user-images.githubusercontent.com/78909727/131829052-1aed1394-39c6-4d57-aea1-6293146adaf8.png
 
 # 배포 과정
-https://user-images.githubusercontent.com/78909727/131829049-cf503536-8c6d-406f-900e-05ae4784cefa.png
+<img src="https://user-images.githubusercontent.com/78909727/131829049-cf503536-8c6d-406f-900e-05ae4784cefa.png" width=100% />
+
